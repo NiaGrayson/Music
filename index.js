@@ -1,5 +1,5 @@
 const audio = document.createElement('audio');
-audio.src = 'Portfolio Edits HTML/Sample Music.mp3';
+audio.src = '/Portfolio%20Edits%20HTML/Sample%20Music.mp3';
 audio.loop = true;
 
 document.body.appendChild(audio);
